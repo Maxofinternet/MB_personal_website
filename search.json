@@ -1,10 +1,17 @@
 [
   {
+    "objectID": "notes.html",
+    "href": "notes.html",
+    "title": "Notes",
+    "section": "",
+    "text": "Date\nTitle\nCategories\n\n\n\n\n\nNo matching items"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Maxime Benallaoua",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+    "text": "I am a science and technology policy specialist and incoming PhD candidate, working at the intersection of diplomacy, innovation economics, and quantitative analysis.\nI currently serve as an Analyst at the OECD Directorate for Science, Technology & Innovation in Paris, where I develop science and technology indicators on emerging technologies (AI, biotechnology, and their convergence).\nPrior to the OECD, I advised France’s Ambassador for Digital Affairs at the Ministry for Europe and Foreign Affairs (MEAE) and served as Deputy Attaché for Science & Technology at the Consulate General of France in San Francisco. I hold graduate degrees in neuroscience (Sorbonne University) and intellectual-property law (Sciences Po Paris)."
   },
   {
     "objectID": "about.html",
@@ -12,5 +19,40 @@
     "title": "About",
     "section": "",
     "text": "About this site"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "OECD & European Patent Office (2025). Mapping the Global Quantum Ecosystem. OECD Publishing. (Co-author)\nOECD (2025). An Overview of National Strategies and Policies for Quantum Technologies, OECD Digital Economy Papers No. 379. OECD Publishing. (Co-author)\nOECD (2024). CSTP Ministerial Key Issue Notes: Anticipatory Governance of Emerging Technologies; International Cooperation and Competition; Making Open Science a Reality (and others). (Co-author)"
+  },
+  {
+    "objectID": "publications.html#policy-reports-oecd-studies",
+    "href": "publications.html#policy-reports-oecd-studies",
+    "title": "Publications",
+    "section": "",
+    "text": "OECD & European Patent Office (2025). Mapping the Global Quantum Ecosystem. OECD Publishing. (Co-author)\nOECD (2025). An Overview of National Strategies and Policies for Quantum Technologies, OECD Digital Economy Papers No. 379. OECD Publishing. (Co-author)\nOECD (2024). CSTP Ministerial Key Issue Notes: Anticipatory Governance of Emerging Technologies; International Cooperation and Competition; Making Open Science a Reality (and others). (Co-author)"
+  },
+  {
+    "objectID": "publications.html#essays-blog-posts",
+    "href": "publications.html#essays-blog-posts",
+    "title": "Publications",
+    "section": "Essays & Blog Posts",
+    "text": "Essays & Blog Posts\n\nBarreneche, A., M. Benallaoua, and D. Valenzuela (2026). “Quantum technologies and the role of governments and policy in kickstarting the second revolution.” OECD Blog, January 2026."
+  },
+  {
+    "objectID": "publications.html#peer-reviewed-research",
+    "href": "publications.html#peer-reviewed-research",
+    "title": "Publications",
+    "section": "Peer-Reviewed Research",
+    "text": "Peer-Reviewed Research\n\nTorquet, N., Marti, F., Campart, C., et al. (2018). “Social interactions impact on the dopaminergic system and drive individuality.” Nature Communications, 9, 3081. (Co-author)"
+  },
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Writing",
+    "section": "",
+    "text": "No matching items"
   }
 ]
