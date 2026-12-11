@@ -1,0 +1,10 @@
+---
+title: "Notes"
+subtitle: "Musing, ideas and various items"
+listing:
+  contents: varia
+  sort: "date desc"
+  type: table
+  categories: true
+  fields: [date, title, categories]
+---

@@ -1,7 +1,26 @@
 ---
 title: "Maxime Benallaoua"
+image: files/profile.jpeg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://linkedin.com/in/maxbenallaoua
+    - icon: envelope
+      text: Email
+      href: mailto:contact@benallaouam.fr
+    - icon: bluesky
+      text: Bluesky
+      href: https://bsky.app/profile/maxbenallaoua.bsky.social
+
 ---
 
-This is a Quarto website.
+I am a **science and technology policy specialist** and incoming **PhD candidate**, working at the intersection of diplomacy, innovation economics, and quantitative analysis.
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+I currently serve as an **Analyst** at the OECD Directorate for Science, Technology & Innovation in Paris, where I develop science and technology indicators on emerging technologies (AI, biotechnology, and their convergence).
+
+Prior to the OECD, I advised France's Ambassador for Digital Affairs at the Ministry for Europe and Foreign Affairs (MEAE) and served as Deputy Attaché for Science & Technology at the Consulate General of France in San Francisco. I hold graduate degrees in neuroscience (Sorbonne University) and intellectual-property law (Sciences Po Paris).
+

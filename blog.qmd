@@ -1,0 +1,10 @@
+---
+title: "Writing"
+subtitle: "Notes and essays on emerging-technology policy, science diplomacy, and innovation data."
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+  fields: [date, title, description, categories, reading-time]
+---

@@ -3,19 +3,29 @@ project:
 
 website:
   title: "Maxime Benallaoua"
+  site-url: https://benallaouam.fr
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: publications.qmd
+        text: Publications
+      - href: blog.qmd
+        text: Writing
+      - href: notes.qmd
+        text: Notes
+    right:
+      - icon: linkedin
+        href: https://linkedin.com/in/maxbenallaoua
+      - icon: envelope
+        href: mailto:contact@benallaouam.fr
+  page-footer:
+    left: "© 2026 Maxime Benallaoua"
+    right: "Paris, France"
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: litera
     css: styles.css
     toc: true
-
-
 

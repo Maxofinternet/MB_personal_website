@@ -1,0 +1,17 @@
+---
+title: "Publications"
+---
+
+## Policy Reports & OECD Studies
+
+* **OECD & European Patent Office (2025).** *Mapping the Global Quantum Ecosystem*. OECD Publishing. *(Co-author)*
+* **OECD (2025).** *An Overview of National Strategies and Policies for Quantum Technologies*, OECD Digital Economy Papers No. 379. OECD Publishing. *(Co-author)*
+* **OECD (2024).** *CSTP Ministerial Key Issue Notes*: Anticipatory Governance of Emerging Technologies; International Cooperation and Competition; Making Open Science a Reality (and others). *(Co-author)*
+
+## Essays & Blog Posts
+
+* **Barreneche, A., M. Benallaoua, and D. Valenzuela (2026).** "Quantum technologies and the role of governments and policy in kickstarting the second revolution." *OECD Blog*, January 2026.
+
+## Peer-Reviewed Research
+
+* **Torquet, N., Marti, F., Campart, C., et al. (2018).** "Social interactions impact on the dopaminergic system and drive individuality." *Nature Communications*, 9, 3081. *(Co-author)*
